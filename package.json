@@ -6,7 +6,6 @@
 	"license": "ISC",
 	"author": "",
 	"type": "module",
-	"main": "index.js",
 	"scripts": {
 		"test-oas30": "tsx ./playground/oas30.ts",
 		"test-oas31": "tsx ./playground/oas31.ts"
@@ -21,6 +20,7 @@
 		"arktype": "^2.2.2",
 		"publint": "^0.3.21",
 		"tsx": "^4.23.0",
+		"typescript": "^6.0.3",
 		"valibot": "^1.4.2",
 		"vite-plus": "^0.2.2",
 		"zod": "^4.4.3"
@@ -31,5 +31,10 @@
 			"version": "11.10.0",
 			"onFail": "download"
 		}
+	},
+	"exports": {
+		"./oas30": "./dist/oas30.mjs",
+		"./oas31": "./dist/oas31.mjs",
+		"./package.json": "./package.json"
 	}
 }

@@ -6,9 +6,10 @@ export default defineConfig({
 	},
 	pack: {
 		entry: {
-			oai30: "src/oai30.ts",
-			oai31: "src/oai31.ts",
+			oas30: "src/oas30.ts",
+			oas31: "src/oas31.ts",
 		},
+		tsconfig: './tsconfig.json',
 		attw: true,
 		publint: true,
 		exports: true,

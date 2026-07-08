@@ -1,4 +1,4 @@
-import { StandardJSONSchemaV1 } from "@standard-schema/spec";
+import type { StandardJSONSchemaV1 } from "@standard-schema/spec";
 import type * as oa from "openapi3-ts/oas30";
 
 type SchemaLike = oa.SchemaObject | oa.ReferenceObject | StandardJSONSchemaV1;

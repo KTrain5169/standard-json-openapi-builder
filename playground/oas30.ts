@@ -1,5 +1,5 @@
-import { OpenApiBuilder } from "../src/oas30";
-import { userSchema } from "./schemas";
+import { OpenApiBuilder } from "../src/oas30.ts";
+import { userSchema } from "./schemas.ts";
 
 const routes = new OpenApiBuilder({
 	openapi: "3.0",

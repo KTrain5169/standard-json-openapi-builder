@@ -1,12 +1,12 @@
-import { StandardJSONSchemaV1 } from "@standard-schema/spec";
+import type { StandardJSONSchemaV1 } from "@standard-schema/spec";
 import {
 	OpenApiBuilder as BaseOpenApiBuilder,
-	PathItemObject,
-	ReferenceObject,
-	SchemaObject,
+	type PathItemObject,
+	type ReferenceObject,
+	type SchemaObject,
 } from "openapi3-ts/oas31";
 
-import { createNormalizer, ParameterLike } from "./utils/normalizers-3_1";
+import { createNormalizer, type ParameterLike } from "./utils/normalizers-3_1.ts";
 
 export class OpenApiBuilder extends BaseOpenApiBuilder {
 	private readonly normalize = createNormalizer("3.1");
