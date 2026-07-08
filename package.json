@@ -1,0 +1,35 @@
+{
+	"name": "standard-json-openapi-generator",
+	"version": "1.0.0",
+	"description": "",
+	"keywords": [],
+	"license": "ISC",
+	"author": "",
+	"type": "module",
+	"main": "index.js",
+	"scripts": {
+		"test-oas30": "tsx ./playground/oas30.ts",
+		"test-oas31": "tsx ./playground/oas31.ts"
+	},
+	"dependencies": {
+		"@standard-schema/spec": "^1.1.0",
+		"openapi3-ts": "^4.6.0"
+	},
+	"devDependencies": {
+		"@arethetypeswrong/core": "^0.18.4",
+		"@changesets/cli": "^2.31.0",
+		"arktype": "^2.2.2",
+		"publint": "^0.3.21",
+		"tsx": "^4.23.0",
+		"valibot": "^1.4.2",
+		"vite-plus": "^0.2.2",
+		"zod": "^4.4.3"
+	},
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "11.10.0",
+			"onFail": "download"
+		}
+	}
+}

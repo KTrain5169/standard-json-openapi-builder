@@ -1,0 +1,23 @@
+name: Build lib
+
+on:
+    push:
+    pull_request:
+    workflow_dispatch:
+
+permissions: {}
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v7
+              with:
+                  persist-credentials: false
+            - uses: voidzero-dev/setup-vp@v1
+              with:
+                  node-version: "24"
+                  cache: true
+            - run: vp install
+            - run: vp check
+            - run: vp pack
