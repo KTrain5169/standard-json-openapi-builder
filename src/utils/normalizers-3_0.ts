@@ -41,7 +41,7 @@ function normalizeMediaType(
 ): oa.MediaTypeObject {
 	return {
 		...mediaType,
-		schema: mediaType.schema ? normalizeSchema(mediaType.schema as SchemaLike, ctx) : undefined,
+		schema: mediaType.schema ? normalizeSchema(mediaType.schema, ctx) : undefined,
 	};
 }
 
@@ -105,7 +105,7 @@ export function normalizeParameter(
 
 	return {
 		...parameter,
-		schema: parameter.schema ? normalizeSchema(parameter.schema as SchemaLike, ctx) : undefined,
+		schema: parameter.schema ? normalizeSchema(parameter.schema, ctx) : undefined,
 		content: parameter.content
 			? Object.fromEntries(
 					Object.entries(parameter.content).map(([type, mediaType]) => [
@@ -127,7 +127,7 @@ function normalizeHeader(
 
 	return {
 		...header,
-		schema: header.schema ? normalizeSchema(header.schema as SchemaLike, ctx) : undefined,
+		schema: header.schema ? normalizeSchema(header.schema, ctx) : undefined,
 		content: header.content
 			? Object.fromEntries(
 					Object.entries(header.content).map(([type, mediaType]) => [
