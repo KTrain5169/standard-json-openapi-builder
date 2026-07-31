@@ -16,6 +16,7 @@
 	},
 	"devDependencies": {
 		"@arethetypeswrong/core": "^0.18.4",
+		"@asteasolutions/zod-to-openapi": "^8.5.0",
 		"@changesets/cli": "^2.31.0",
 		"arktype": "^2.2.2",
 		"publint": "^0.3.21",
